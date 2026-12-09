@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>家計簿</title>
+<meta name="description" content="手取り・固定費・生活費・乗り物の費用から、毎月いくら貯金できるかを出す家計簿">
+<meta name="theme-color" content="#1E6B52">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="家計簿">
+<meta name="robots" content="noindex">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/kakeibo.css">
+</head>
+<body>
+<div class="shell">
+  <nav class="nav" id="nav">
+    <div class="brand"><i class="ti ti-pig-money" aria-hidden="true"></i><span>家計簿</span></div>
+    <button data-view="home" class="active"><i class="ti ti-chart-pie" aria-hidden="true"></i><span>ホーム</span></button>
+    <button data-view="spend"><i class="ti ti-shopping-cart" aria-hidden="true"></i><span>支出</span></button>
+    <button data-view="fixed"><i class="ti ti-home-dollar" aria-hidden="true"></i><span>固定費</span></button>
+    <button data-view="vehicle"><i class="ti ti-car" aria-hidden="true"></i><span>乗り物</span></button>
+    <button data-view="income"><i class="ti ti-wallet" aria-hidden="true"></i><span>収入・貯金</span></button>
+    <button data-view="settings"><i class="ti ti-settings" aria-hidden="true"></i><span>設定</span></button>
+  </nav>
+  <main id="main"></main>
+</div>
+<div id="toast" class="toast" hidden></div>
+<div id="drop" class="drop" hidden><div><i class="ti ti-file-upload" aria-hidden="true"></i><p>ここにドロップ</p><span>家計表の Excel、年収計算表の income_data.json・バックアップ、のりもの維持費のバックアップ、家計簿のバックアップ</span></div></div>
+<noscript>このアプリには JavaScript が必要です。</noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
